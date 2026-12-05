@@ -14,6 +14,7 @@ export class ColorService {
         this.colorHttp.get('/api/colors', { observe: 'response' }).subscribe((fullResponse) => {
             console.log(fullResponse.status);
             console.log(fullResponse.body);
+            return fullResponse;
         })
     }
 

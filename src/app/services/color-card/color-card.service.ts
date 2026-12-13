@@ -2,6 +2,7 @@ import { Service, inject } from '@angular/core';
 import { HttpClient } from '@angular/common/http'
 import { ColorCard } from '../../pages/color-card/color-card.component'
 import { Color } from '../../models/color.model'
+import {Observable, EMPTY} from "rxjs"
 
 @Service()
 export class ColorService {
@@ -10,13 +11,37 @@ export class ColorService {
     /**
      * Need to include error handling and ensuring correct codes are sent
      */
-    getAllColors() {
-        this.colorHttp.get('/api/colors', { observe: 'response' }).subscribe((fullResponse) => {
-            console.log(fullResponse.status);
-            console.log(fullResponse.body);
-            return fullResponse;
-        })
-    }
+     getAllColors(): Observable<Color[]> {
+
+        return this.colorHttp.get<Color[]>('http://localhost:3000/api/colors');
+
+        }
+     }
+    // getAllColors(): Observable<Color[]> {
+    //     let returnedData: any= EMPTY;
+    //     this.colorHttp.get<Color[]>('http://localhost:3000/api/colors').subscribe({
+    //         next: data => {
+    //             //console.log('service next data: ', data);
+    //             // assign the data to returnedData variable
+    //             returnedData = data;
+    //         },
+    //         error: err => {
+
+    //         },
+    //         complete: () => {
+
+    //             console.log('service complete: ', returnedData);
+    //             if (returnedData !== EMPTY) {
+    //                 console.log('service returning filled observable');
+    //                 return returnedData;
+    //             } else {
+    //                 console.log('service returning EMPTY observable');
+    //                 return EMPTY;
+    //             }
+    //         }
+    //     })
+    // }
+
 
     /**
      * URL: paint-compare.com/<brand>/colors/<color-section>
@@ -38,11 +63,11 @@ export class ColorService {
      * colorSection: also pulled from the URL, used to grab all the colors in that section
      * (ie. Red, Blue, etc...)
      */
-    loadSelectedColors(brandName: String, colorSection: String) {
+    // loadSelectedColors(brandName: String, colorSection: String) {
 
 
 
-    }
+    // }
 
-}
+// }
 

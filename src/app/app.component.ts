@@ -12,7 +12,8 @@ import { Home } from './pages/home/home.component'
 // })
 
 @Component({
-  imports: [RouterOutlet, ColorCard, ColorsPage, RouterLink, Home],
+ // imports: [RouterOutlet, ColorCard, ColorsPage, RouterLink, Home],
+  imports: [RouterOutlet, RouterLink],
   selector: 'app-root',
   templateUrl: './app.html',
   styleUrl: './app.css'

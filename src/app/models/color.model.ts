@@ -23,7 +23,7 @@
  */
 
 export interface Color {
-    companyName: string,
+    brand: string,
     colorNumber: string,
     colorName: string,
     lrvNumber?: number,

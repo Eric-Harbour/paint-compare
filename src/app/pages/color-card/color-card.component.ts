@@ -16,7 +16,7 @@ export class ColorCard {
 
   selectedColor: Color = {
     // example:
-    companyName: 'Sherwin-Williams',
+    brand: 'Sherwin-Williams',
     colorNumber: '6789',
     colorName: 'BLUE MOSQUE',
     lrvNumber: 17,

@@ -4,8 +4,7 @@
     column-width: 300px;
     
 } */
-
-.nav-links {
+.nav-links{
     /*.nav-links grid only affects left-side-header and right-side-header*/
     display: grid;
     grid-template-columns: 35% 30% 35%;

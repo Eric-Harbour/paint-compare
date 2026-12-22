@@ -4,11 +4,10 @@ import { HttpClient } from '@angular/common/http'
 import { ColorService } from '../../services/color-card/color-card.service'
 import {Observable} from "rxjs"
 import { Color } from '../../models/color.model'
-import { JsonPipe } from '@angular/common';
 import { ColorCard } from './color-card/color-card.component';
 
 @Component({
-  imports: [JsonPipe, ColorCard],
+  imports: [ColorCard],
   selector: 'app-colors-page',
   styleUrl: './colors-page.css',
   templateUrl: './colors-page.html',

@@ -1,5 +1,5 @@
 import { Routes } from '@angular/router';
-import { ColorCard } from '../pages/color-card/color-card.component'
+import { ColorCard } from '../pages/colors-page/color-card/color-card.component'
 import { ColorsPage } from '../pages/colors-page/colors-page.component'
 import { SWReds } from '../pages/colors-page/reds/sw-reds/sw-reds.component'
 import { App } from '../app.component'

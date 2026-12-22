@@ -12,7 +12,15 @@
         <a id="designer" routerLink="">Designer Edition</a>
     </div>
     <div class="color-section-list">
-        <p>{{colorList()[0].colorName| json}}</p>
+        @for (color of colorList(); track color.colorNum) {
+             <app-color-card 
+                [colorName] = color.colorName
+                [colorNum] = color.colorNum
+                [location]=color.location
+                [colorHexCode]=color.hexNumber
+              />
+        }
+       
     </div>
-
+    
 </div>

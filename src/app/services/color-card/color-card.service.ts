@@ -1,6 +1,6 @@
 import { Service, inject } from '@angular/core';
 import { HttpClient } from '@angular/common/http'
-import { ColorCard } from '../../pages/color-card/color-card.component'
+import { ColorCard } from '../../pages/colors-page/color-card/color-card.component'
 import { Color } from '../../models/color.model'
 import {Observable, EMPTY} from "rxjs"
 
@@ -14,8 +14,13 @@ export class ColorService {
      getAllColors(): Observable<Color[]> {
 
         return this.colorHttp.get<Color[]>('http://localhost:3000/api/colors');
+    }
 
-        }
+    /**
+     * Build the color cards once we have the colors data
+     */
+    
+        
      }
     // getAllColors(): Observable<Color[]> {
     //     let returnedData: any= EMPTY;

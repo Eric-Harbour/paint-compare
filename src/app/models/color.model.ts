@@ -24,16 +24,16 @@
 
 export interface Color {
     brand: string,
-    colorNumber: string,
+    colorNum: string,
     colorName: string,
     lrvNumber?: number,
     lrvDescription?: string,
-    locationNumber?: string,
+    location?: string,
     tintedPrimer?: string,
     limitations?: string,
     interiorBase?: string,
     exteriorBase?: string,
     colorSection: string,
     isBase?: boolean,
-    hexCode?: string
+    hexNumber?: string
 }

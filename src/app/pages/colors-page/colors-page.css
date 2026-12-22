@@ -8,7 +8,7 @@
     grid-template-columns: 5% 5% 80% 5% 5%;
     grid-template-rows: 5%, 90%, 5;
     height: 83vh;
-    background-color:darkseagreen;
+    /* background-color:darkseagreen; */
     align-content: center
 }
 
@@ -98,7 +98,7 @@
     } */
 
 .color-section-list {
-    background-color: tan;
+    /* background-color: tan; */
     grid-column-start: 2;
     grid-column-end: 5;
     grid-row: 2;

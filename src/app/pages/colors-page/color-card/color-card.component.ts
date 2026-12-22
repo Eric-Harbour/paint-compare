@@ -21,9 +21,6 @@ import { JsonPipe } from '@angular/common';
         <p id="tinted-primer">{{tintedPrimer()}}</p>
         <p id="color">{{color() | json}}</p>
     </div>
-    <div class="button-div">
-        <button (click)="randomColor()">Random</button>
-    </div>
 </body>
 <router-outlet></router-outlet>
 `,

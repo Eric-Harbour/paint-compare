@@ -1,0 +1,70 @@
+/* .header-links {
+    display: grid;
+    grid-template-columns: 15% 15% 40% 15% 15%;
+    column-width: 300px;
+    
+} */
+.nav-links{
+    /*.nav-links grid only affects left-side-header and right-side-header*/
+    display: grid;
+    grid-template-columns: 35% 30% 35%;
+    grid-template-rows: 80% 20%;
+    /* column-width: 300px; */
+    background-color: blue;
+    font-size: 20px;
+    text-align: center;
+    vertical-align: bottom;
+
+    height: 100px;
+
+    & .left-side-header-content {
+        display: grid;
+        grid-column: 1;
+        grid-template-columns: 50% 50%;
+        /* grid-column: 1 / 2; */
+        /* text-align: right; */
+        background-color: yellow;
+
+        & #hometab {
+            border-style: dashed;
+        }
+
+        & #color-page {
+            border-style: dashed;
+        }
+    }
+
+    & .right-side-header-content {
+        grid-column: 3;
+        display: grid;
+        grid-template-columns: 50% 50%;
+        /* text-align: left; */
+        background-color: yellow;
+
+        & #listAllColors {
+            grid-column: 1;
+            border-style: dashed;
+            /* grid-row: 1; */
+        }
+
+        & #brands {
+            grid-column: 2;
+            border-style: dashed;
+            /* grid-row: 1; */
+        }
+    }
+}
+
+
+
+#hometab {
+    /* grid-column: 1;
+    grid-row: 1; */
+
+
+}
+
+#color-page {
+    /* grid-column: 2;
+    grid-row: 1; */
+}

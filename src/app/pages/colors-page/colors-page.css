@@ -1,0 +1,108 @@
+/*
+    main-stage:
+    1st row: holds the color header
+    2nd row: holds the body that contains the color cards
+*/
+.main-stage {
+    display: grid;
+    grid-template-columns: 5% 5% 80% 5% 5%;
+    grid-template-rows: 5%, 90%, 5;
+    height: 83vh;
+    /* background-color:darkseagreen; */
+    align-content: center
+}
+
+.color-section-headers {
+
+    /* determines how the color selection headers sits */
+    grid-row: 1;
+    grid-column-start: 2;
+    grid-column-end: 5;
+
+    /* determines how the contents inside it sits */
+    display: grid;
+    grid-template-columns: 10% 10% 10% 10% 10% 10% 10% 10% 10% 10%;
+    grid-template-rows: 100%;
+    /* width: 90vw; */
+    height: 5vw;
+    align-items: auto;
+    overflow-x: visible;
+    background-color:cornflowerblue;
+
+    & #reds {
+        /* grid-row: 1; */
+        /* grid-column: 1; */
+        background-color: red;
+        /* font-size: 100px; */
+    }
+
+    & #oranges {
+        /* grid-row: 1; */
+        /* grid-column: 2; */
+        background-color: orange;
+    }
+
+    & #yellows {
+        /* grid-row: 1; */
+        /* grid-column: 3; */
+        background-color: yellow
+    }
+
+    & #greens {
+        /* grid-row: 1; */
+        /* grid-column: 4; */
+        background-color: green;
+    }
+
+    & #blues {
+        /* grid-row: 1; */
+        /* grid-column: 5; */
+        background-color: blue;
+    }
+
+    & #purples {
+        /* grid-row: 1; */
+        /* grid-column: 6; */
+        background-color: purple;
+    }
+
+    & #neutrals {
+        /* grid-row: 1; */
+        /* grid-column: 7; */
+        background-color: gray;
+    }
+
+    & #whites-pastels {
+        /* grid-row: 1; */
+        /* grid-column: 8; */
+        background-color: white;
+    }
+
+    & #historic-timeless {
+        /* grid-row: 1; */
+        /* grid-column: 9; */
+        background-color: teal;
+    }
+
+    & #designer {
+        /* grid-row: 1; */
+        /* grid-column: 10; */
+        background-color: black;
+        color: white;
+    }
+}
+
+/* .color-section-headers > a {
+        font-size: 30px;
+        font-display:auto;
+    } */
+
+.color-section-list {
+    /* background-color: tan; */
+    display: grid;
+    grid-column-start: 2;
+    grid-column-end: 5;
+    grid-template-columns: repeat(7, 1fr);
+    grid-row: 2;
+    height: 70vh;
+}
